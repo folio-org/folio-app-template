@@ -87,14 +87,8 @@ git push
 
 ## Step 3: Request infrastructure setup
 
-Contact the **Kitfox team** to:
-
-- Set `snapshot` as the default branch
-- Configure branch rulesets
-- Set up GitHub App integration (EUREKA_CI_APP_ID / EUREKA_CI_APP_KEY secrets)
-- Enable merge queue
-
 Set the `SLACK_NOTIF_CHANNEL` repository variable: navigate to Settings → Secrets and variables → Actions → Variables, and create the variable with your team's Slack channel ID.
+Add the Kitfox and FSE teams as repo administrators.
 
 ## Step 4: Enable automated updates
 
