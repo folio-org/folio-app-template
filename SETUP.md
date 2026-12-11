@@ -118,7 +118,7 @@ git push
 
 ## Verification checklist
 
-- [ ] `snapshot` branch: update-scheduler workflow triggers within 20 minutes and resolves module versions
+- [ ] `snapshot` branch: a manual run of the update-scheduler workflow resolves module versions
 - [ ] `snapshot` branch: `application.lock.json` is generated with resolved module versions
 - [ ] `snapshot` branch: application descriptor is published to FAR
 - [ ] `master` branch: `eureka-ci / validate-application` check passes
